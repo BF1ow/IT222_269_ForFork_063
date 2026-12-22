@@ -29,7 +29,7 @@
                     <li><a href="room.php">ห้องพัก&ราคา</a></li>
                     <li><a href="guest.php">สมุดเยี่ยม</a></li>
                     <li><a href="contact.php">ติดต่อ</a></li>
-                     <li><a href="facility.php">ความสะดวกมากๆ</li>
+                     <li><a href="facility.php">ความสะดวกมาก</li>
                 </ul>
                 <?php include "login_form.php"; ?>
             </td>
